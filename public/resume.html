@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshat Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f8ff;
+      --ink: #0f172a;
+      --muted: #334155;
+      --line: #d6e2f3;
+      --brand: #0ea5e9;
+      --brand-2: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, sans-serif;
+      background: radial-gradient(circle at top right, #e0f2fe 0%, #f4f8ff 45%, #f7fbff 100%);
+      color: var(--ink);
+      padding: 28px;
+    }
+
+    .resume {
+      max-width: 980px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    .header {
+      padding: 26px 28px;
+      background: linear-gradient(135deg, #e0f2fe, #eef2ff);
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Syne, sans-serif;
+      font-size: 2rem;
+      line-height: 1.1;
+      letter-spacing: 0.3px;
+    }
+
+    .role {
+      margin-top: 8px;
+      font-weight: 600;
+      color: var(--brand-2);
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      margin-top: 14px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .contact a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    .contact a:hover {
+      color: var(--brand-2);
+      border-color: var(--brand-2);
+    }
+
+    .body {
+      padding: 24px 28px 30px;
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 26px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--brand-2);
+      font-weight: 800;
+    }
+
+    .section {
+      margin-bottom: 18px;
+    }
+
+    p {
+      margin: 0;
+      line-height: 1.65;
+      color: #1e293b;
+      font-size: 0.95rem;
+    }
+
+    .item {
+      padding: 0 0 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+      align-items: baseline;
+    }
+
+    .title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #0b1220;
+    }
+
+    .meta {
+      font-size: 0.83rem;
+      color: #475569;
+      white-space: nowrap;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 17px;
+    }
+
+    li {
+      margin: 3px 0;
+      line-height: 1.5;
+      color: #1f2937;
+      font-size: 0.92rem;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      border: 1px solid #bfdbfe;
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .actions {
+      margin: 16px 28px 0;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .btn {
+      border: 1px solid #93c5fd;
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    @media (max-width: 900px) {
+      body {
+        padding: 12px;
+      }
+
+      .body {
+        grid-template-columns: 1fr;
+        padding: 18px;
+      }
+
+      .header {
+        padding: 20px 18px;
+      }
+
+      .actions {
+        margin: 12px 18px 0;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+      }
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #fff;
+      }
+
+      .resume {
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .actions {
+        display: none;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="resume">
+    <div class="header">
+      <h1>Akshat</h1>
+      <div class="role">B.Tech CSE Student | Python, C++, DSA | Aspiring Software Engineer</div>
+      <div class="contact">
+        <span>Phone: +91 8091227060</span>
+        <a href="mailto:kakshat349@gmail.com">Email: kakshat349@gmail.com</a>
+        <a href="https://github.com/Akshat-ak-hub" target="_blank" rel="noopener noreferrer">GitHub: Akshat-ak-hub</a>
+        <a href="https://www.linkedin.com/in/akshat-167271347/" target="_blank" rel="noopener noreferrer">LinkedIn: akshat-167271347</a>
+        <a href="https://leetcode.com/u/akshat__15_/" target="_blank" rel="noopener noreferrer">LeetCode: akshat__15_</a>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a class="btn" href="/">Back to Portfolio</a>
+      <button class="btn primary" onclick="window.print()">Download as PDF</button>
+    </div>
+
+    <div class="body">
+      <div>
+        <section class="section">
+          <h2>Professional Summary</h2>
+          <p>
+            Computer Science Engineering student at Chandigarh University with strong interest in Data Structures,
+            Algorithms, and full-stack software development. Experienced in building practical web tools and algorithm
+            visualization projects, with a growth-focused mindset toward AI and data-driven systems.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Projects</h2>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">Dijkstra Algorithm Visualizer</div>
+              <div class="meta">JavaScript, Graphs</div>
+            </div>
+            <ul>
+              <li>Built an interactive graph visualizer that demonstrates Dijkstra's shortest-path algorithm.</li>
+              <li>Implemented step-by-step traversal, distance updates, and shortest-path highlighting.</li>
+              <li>Focused on educational clarity and responsive UI interactions.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">Online PDF Tool</div>
+              <div class="meta">HTML, JavaScript</div>
+            </div>
+            <ul>
+              <li>Developed a browser-based application for PDF merge, split, and compression operations.</li>
+              <li>Designed a clean and responsive interface for quick document workflows.</li>
+              <li>Deployed for fast access and stable performance.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">Priya Public School Website</div>
+              <div class="meta">React, Tailwind CSS</div>
+            </div>
+            <ul>
+              <li>Designed and developed a responsive school portal for academic and administrative information.</li>
+              <li>Implemented modern UI/UX patterns and optimized layouts across devices.</li>
+              <li>Deployed production-ready build on Vercel.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">QR Code Generator</div>
+              <div class="meta">Python</div>
+            </div>
+            <ul>
+              <li>Created a utility to generate QR codes for URLs, text, and contact fields.</li>
+              <li>Supported practical use cases with a user-friendly and efficient workflow.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">Digital Dice Circuit</div>
+              <div class="meta">IoT, Electronics</div>
+            </div>
+            <ul>
+              <li>Built a dice simulator using IC 555 timer and IC 4017N decade counter components.</li>
+              <li>Applied prototyping and circuit-design fundamentals in a practical hardware project.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Achievement</h2>
+          <div class="item">
+            <div class="item-head">
+              <div class="title">Social Internship</div>
+              <div class="meta">1 Month</div>
+            </div>
+            <ul>
+              <li>Worked on rural development, community participation, and sustainable practices.</li>
+              <li>Gained field exposure to Gram Sabha processes and organic-farming activities.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div>
+        <section class="section">
+          <h2>Education</h2>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">B.Tech, Computer Science Engineering</div>
+              <div class="meta">CGPA: 7.48</div>
+            </div>
+            <p>Chandigarh University</p>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">Class XII (Science)</div>
+              <div class="meta">73.4%</div>
+            </div>
+            <p>G.S.S.S SAI</p>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <div class="title">Class X</div>
+              <div class="meta">86%</div>
+            </div>
+            <p>Dhruva Public School</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="pill">Python</span>
+            <span class="pill">C++</span>
+            <span class="pill">C</span>
+            <span class="pill">Java</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">HTML/CSS</span>
+            <span class="pill">React</span>
+            <span class="pill">Tailwind CSS</span>
+            <span class="pill">DSA</span>
+            <span class="pill">Git/GitHub</span>
+            <span class="pill">IoT Basics</span>
+            <span class="pill">AI Basics</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Certifications</h2>
+          <div class="item">
+            <ul>
+              <li>Full Stack Development Course</li>
+              <li>Development Methodologies Overview - Coursera</li>
+              <li>Object-Oriented Programming and Functions - Coursera</li>
+              <li>Design Thinking and Creativity for Innovation</li>
+              <li>Academic Writing Skills and IPR</li>
+              <li>Python Basics: Selection and Iteration</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
